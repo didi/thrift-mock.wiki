@@ -1,2 +1,2 @@
-1. blocking server
-2. nonblocking server 
+1. [blocking server](https://github.com/didi/thrift-mock/wiki/BlockingServer)
+2. [nonblocking server](https://github.com/didi/thrift-mock/wiki/nonBlockingServer)
